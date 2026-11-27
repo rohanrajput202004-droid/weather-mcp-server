@@ -62,7 +62,3 @@ Once connected, ask Claude things like:
 - `Program.cs` - sets up the MCP server with stdio transport
 - `WeatherTools.cs` - defines the `get_alerts` and `get_forecast` tools
 - `HttpClientExt.cs` - helper for making JSON requests to the NWS API
-
-## Credits
-
-Built by following the official [MCP quickstart guide](https://modelcontextprotocol.io).
